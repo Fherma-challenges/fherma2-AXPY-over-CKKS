@@ -1,0 +1,8 @@
+kind = "solution"
+spec = "axpy/axpy@1.0.0"
+fingerprint = "sha256:703a075ab45c0402"
+
+[fhe]
+library = "openfhe"
+library_version = "1.5.1"
+scheme = "ckks"
